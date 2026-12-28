@@ -2,6 +2,8 @@
 
 <img src="assets/banner.svg" alt="Tahir Shah Bukhari, AI Engineer and Founder of 911MAKERS" width="100%">
 
+<img src="assets/tahir.png" alt="Tahir Shah Bukhari" width="150">
+
 <p>
   <a href="https://911makers.com"><img alt="911MAKERS" src="https://img.shields.io/badge/911MAKERS-founder-F5D27A?style=for-the-badge&labelColor=0B0B0C"></a>
   <img alt="AIwithTahir" src="https://img.shields.io/badge/AIwithTahir-AI%20engineering-F5D27A?style=for-the-badge&labelColor=0B0B0C">
